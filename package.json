@@ -1,0 +1,17 @@
+{
+  "name": "serialized-bnb-chain-quickstart",
+  "version": "1.0.0",
+  "description": "Onchain market data and token security checks on BNB Smart Chain with the Serialized API",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "token": "node examples/token.mjs",
+    "candles": "node examples/candles.mjs",
+    "trades": "node examples/trades.mjs",
+    "holders": "node examples/holders.mjs",
+    "security": "node examples/security.mjs",
+    "wallet": "node examples/wallet.mjs"
+  }
+}
